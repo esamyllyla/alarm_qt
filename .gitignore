@@ -1,0 +1,11 @@
+# ignore everything
+*
+
+# except these files
+!.gitignore
+!.README.md
+
+# and .cpp, .h and .pro files
+!*.cpp
+!*.h
+!*.pro
